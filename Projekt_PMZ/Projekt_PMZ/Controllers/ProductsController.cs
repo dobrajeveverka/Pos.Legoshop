@@ -14,7 +14,6 @@ namespace Projekt_PMZ.Controllers
             new Product { Id = 2, Name = "LEGO Star Wars Millennium Falcon", Price = 2099, StockQuantity = 8, PiecesCount = 921, Age = 9, IsHidden = false, CategoryId = 2 },
             new Product { Id = 3, Name = "LEGO Icons Eiffelova věž", Price = 6499, StockQuantity = 5, PiecesCount = 10001, Age = 18, IsHidden = false, CategoryId = 3 }
         };
-    };
 
         [HttpGet]
         public ActionResult<List<Product>> GetAll()
@@ -34,5 +33,7 @@ namespace Projekt_PMZ.Controllers
             }
             return NotFound(); //404
         }
+
+        
     }
 }

@@ -1,3 +1,6 @@
+using Projekt_PMZ.Repositories;
+using Projekt_PMZ.Services;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.

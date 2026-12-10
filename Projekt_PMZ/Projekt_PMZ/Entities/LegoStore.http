@@ -1,0 +1,14 @@
+
+LegoStore_Api_HostAddress = https://localhost:7000
+
+### 1. Všechny produkty
+GET {{LegoStore_Api_HostAddress}}/api/products
+Accept: application/json
+
+### 2. Existující produkt
+GET {{LegoStore_Api_HostAddress}}/api/products/1
+Accept: application/json
+
+### 3. Neexistující produkt
+GET {{LegoStore_Api_HostAddress}}/api/products/999
+Accept: application/json
