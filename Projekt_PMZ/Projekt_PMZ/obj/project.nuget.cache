@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "41G7A1lybik=",
+  "success": true,
+  "projectFilePath": "Z:\\PMZ\\Projekt_PMZ\\Projekt_PMZ\\Projekt_PMZ.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\c23veverkavi\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.11\\microsoft.aspnetcore.openapi.10.0.11.nupkg.sha512",
+    "C:\\Users\\c23veverkavi\\.nuget\\packages\\microsoft.openapi\\2.7.5\\microsoft.openapi.2.7.5.nupkg.sha512",
+    "C:\\Users\\c23veverkavi\\.nuget\\packages\\scalar.aspnetcore\\3.0.2\\scalar.aspnetcore.3.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}
